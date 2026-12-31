@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--
+SPDX-FileCopyrightText: Mathis Brüchert <mbb-mail@gmx.de>
+SPDX-License-Identifier: CC-SA-1.0
+-->
+<svg
+   width="59.999989mm"
+   height="60mm"
+   viewBox="0 0 59.999989 59.999998"
+   version="1.1"
+   id="svg1"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <linearGradient
+       id="linearGradient229">
+      <stop
+         style="stop-color:#06ef6e;stop-opacity:1;"
+         offset="0"
+         id="stop228" />
+      <stop
+         style="stop-color:#06efce;stop-opacity:0;"
+         offset="0.99669248"
+         id="stop229" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient178">
+      <stop
+         style="stop-color:#066bef;stop-opacity:1;"
+         offset="0"
+         id="stop177" />
+      <stop
+         style="stop-color:#cc06ef;stop-opacity:1;"
+         offset="0.99989998"
+         id="stop178" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient160">
+      <stop
+         style="stop-color:#ffffff;stop-opacity:1;"
+         offset="0.38247246"
+         id="stop159" />
+      <stop
+         style="stop-color:#ffffff;stop-opacity:0;"
+         offset="1"
+         id="stop160" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient158">
+      <stop
+         style="stop-color:#ffffff;stop-opacity:1;"
+         offset="0.38247246"
+         id="stop157" />
+      <stop
+         style="stop-color:#ffffff;stop-opacity:0;"
+         offset="1"
+         id="stop158" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient125">
+      <stop
+         style="stop-color:#ffffff;stop-opacity:1;"
+         offset="0.30992261"
+         id="stop124" />
+      <stop
+         style="stop-color:#ffffff;stop-opacity:0;"
+         offset="1"
+         id="stop125" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient33">
+      <stop
+         style="stop-color:#06ef6e;stop-opacity:1;"
+         offset="0"
+         id="stop32" />
+      <stop
+         style="stop-color:#06efce;stop-opacity:1;"
+         offset="0.99669248"
+         id="stop33" />
+    </linearGradient>
+    <radialGradient
+       xlink:href="#linearGradient229"
+       id="radialGradient151"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(6.0642919,5.6441948e-6,-5.134758e-6,5.1330817,-909.28964,-549.00147)"
+       cx="179.38229"
+       cy="129.06421"
+       fx="179.38229"
+       fy="129.06421"
+       r="5.6500001" />
+    <radialGradient
+       xlink:href="#linearGradient229"
+       id="radialGradient152"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(2.8234102,1.6713382e-6,-6.1290879e-7,2.7164511,-323.27984,-251.81986)"
+       cx="177.02179"
+       cy="143.27225"
+       fx="177.02179"
+       fy="143.27225"
+       r="10.676385" />
+    <linearGradient
+       xlink:href="#linearGradient125"
+       id="linearGradient152"
+       gradientUnits="userSpaceOnUse"
+       x1="179.03574"
+       y1="131.95447"
+       x2="162.43108"
+       y2="145"
+       gradientTransform="translate(75.000001,25.127507)" />
+    <linearGradient
+       xlink:href="#linearGradient158"
+       id="linearGradient154"
+       gradientUnits="userSpaceOnUse"
+       x1="170.6358"
+       y1="87.133705"
+       x2="142.5"
+       y2="87.133705" />
+    <linearGradient
+       xlink:href="#linearGradient33"
+       id="linearGradient156"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(74.923772,0.12734164)"
+       x1="135.07623"
+       y1="171.75851"
+       x2="169.42558"
+       y2="171.75851" />
+    <linearGradient
+       xlink:href="#linearGradient160"
+       id="linearGradient172"
+       gradientUnits="userSpaceOnUse"
+       x1="170.6358"
+       y1="87.133705"
+       x2="142.5"
+       y2="87.133705" />
+    <linearGradient
+       xlink:href="#linearGradient178"
+       id="linearGradient174"
+       x1="224.45251"
+       y1="186.93211"
+       x2="247.55721"
+       y2="186.93211"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.93251382,0,0,0.93251382,16.213916,12.615334)" />
+    <linearGradient
+       xlink:href="#linearGradient178"
+       id="linearGradient180"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.93251382,0,0,0.93251382,16.164518,12.615334)"
+       x1="224.45251"
+       y1="186.93211"
+       x2="247.55721"
+       y2="186.93211" />
+    <linearGradient
+       xlink:href="#linearGradient33"
+       id="linearGradient230"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.93251382,0,0,0.93251382,16.213916,12.615334)"
+       x1="235.05737"
+       y1="186.93211"
+       x2="247.55721"
+       y2="186.93211" />
+  </defs>
+  <g
+     id="layer1"
+     transform="translate(-210.00001,-137.5)">
+    <rect
+       style="opacity:1;fill:#0f1a11;fill-opacity:1;stroke:none;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.202083;paint-order:markers fill stroke"
+       id="rect143"
+       width="60"
+       height="60"
+       x="210"
+       y="137.5"
+       rx="7.5000014"
+       ry="7.5000014" />
+    <path
+       style="fill:none;stroke:url(#linearGradient154);stroke-width:1.3;stroke-linecap:round;stroke-dasharray:none"
+       transform="translate(75.000002,75.127508)"
+       d="m 187.5,93.561623 v 3.792544 A 2.6458333,2.6458333 135 0 1 184.85417,100 h -14.70834 a 4.2223749,4.2223749 32.072166 0 1 -3.79969,-2.380973 l -0.11537,-0.238053 a 4.2223749,4.2223749 32.072166 0 0 -3.79969,-2.380973 h -26.25833"
+       id="path143" />
+    <path
+       style="fill:none;stroke:url(#linearGradient172);stroke-width:1.3;stroke-linecap:round;stroke-dasharray:none"
+       transform="translate(75.000002,75.127508)"
+       d="m 135.32917,75 h 44.525 a 3.907983,3.907983 34.099295 0 1 3.62847,2.456595 l 3.03472,7.58681 A 13.738707,13.738707 79.099295 0 1 187.5,90.145833 v 3.41579"
+       id="path144" />
+    <path
+       style="opacity:1;fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       d="m 244.47767,150 -4.34334,-3.68625 4.34334,-3.68625 4.34334,3.68625 z"
+       id="path145" />
+    <path
+       id="path146"
+       style="baseline-shift:baseline;display:inline;overflow:visible;opacity:1;vector-effect:none;fill:url(#linearGradient152);stroke:none;stroke-linecap:round;stroke-linejoin:round;paint-order:markers fill stroke;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+       d="m 211.864,154.47725 c -0.35926,-3.4e-4 -0.65066,0.29083 -0.65061,0.65009 -3.4e-4,0.35946 0.29114,0.65095 0.65061,0.65061 3.79357,0 20.15091,4.6e-4 28.19673,0 0.99628,-6e-5 1.78904,0.79277 1.78903,1.78904 v 14.72726 l 0.0816,0.16898 c 0.28101,0.57986 0.70571,1.06003 1.21905,1.4056 v -16.30184 c 1e-5,-1.69884 -1.3909,-3.08984 -3.08973,-3.08974 -8.04572,4.5e-4 -24.40302,0 -28.19673,0 z m 35.63607,0 c -1.73204,0 -3.15072,1.41816 -3.15072,3.1502 v 16.76021 c 0.2581,0.0589 0.52541,0.0894 0.79737,0.0894 h 0.50385 v -16.84961 c 0,-1.02946 0.82004,-1.8495 1.8495,-1.8495 h 4.99969 c 1.02943,0 1.85002,0.82007 1.85002,1.8495 v 16.84961 h 1.30069 v -16.84961 c 0,-1.732 -1.41871,-3.1502 -3.15071,-3.1502 z" />
+    <g
+       id="g147"
+       style="opacity:1"
+       transform="translate(75.000001,0.12750794)">
+      <path
+         id="path147"
+         style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:url(#radialGradient152);stroke-linecap:round;stroke-linejoin:bevel;paint-order:markers fill stroke;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+         d="m 148.12533,155.65045 18.72443,17.96841 v -16.17937 c 1e-5,-0.99627 -0.79275,-1.7891 -1.78903,-1.78904 -7.73612,4.4e-4 -13.14086,3e-5 -16.9354,0 z" />
+    </g>
+    <g
+       id="g148"
+       style="opacity:1"
+       transform="translate(75.000001,25.127507)">
+      <path
+         id="path148"
+         style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:url(#radialGradient151);stroke-linecap:round;stroke-linejoin:round;paint-order:markers fill stroke;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+         d="m 172.50007,130.65045 c -1.02943,0 -1.8495,0.82007 -1.8495,1.8495 v 17.50022 h 6.1991 a 0.64999998,0.64999998 0 0 1 0.65009,-0.65061 h 1.85002 v -16.84961 c 0,-1.02943 -0.82059,-1.8495 -1.85002,-1.8495 z" />
+    </g>
+    <path
+       id="path156"
+       style="baseline-shift:baseline;display:inline;overflow:visible;opacity:1;vector-effect:none;fill:url(#linearGradient156);stroke:none;stroke-linecap:round;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+       d="m 228.90024,171.89542 c -1.18659,0 -2.22718,0.66186 -2.76727,1.63504 -0.2502,0.45083 -0.74164,0.87488 -1.23249,0.87488 H 210.0001 v 1.3007 h 14.82442 c 0.53261,0 1.06406,0.46101 1.3472,0.94309 0.55,0.93641 1.56963,1.56838 2.72852,1.56838 1.73885,0 3.16208,-1.42323 3.16208,-3.16208 0,-1.73886 -1.42328,-3.16001 -3.16208,-3.16001 z m 7.93957,0.0698 c -1.73836,0 -3.16208,1.42372 -3.16208,3.16208 0,1.73836 1.42372,3.16208 3.16208,3.16208 1.73836,0 3.16001,-1.42372 3.16001,-3.16208 0,-1.73836 -1.42165,-3.16208 -3.16001,-3.16208 z m -7.94164,1.2268 c 1.03653,0 1.86139,0.82482 1.86139,1.86138 0,1.03656 -0.82483,1.86139 -1.86139,1.86139 -1.03657,0 -1.85931,-0.82486 -1.85932,-1.86139 0,-1.03653 0.82279,-1.86138 1.85932,-1.86138 z m 7.94164,0.0739 c 1.03578,0 1.86087,0.8256 1.86087,1.86139 0,1.03579 -0.82509,1.86139 -1.86087,1.86139 -1.03579,0 -1.86139,-0.8256 -1.86139,-1.86139 0,-1.03579 0.8256,-1.86139 1.86139,-1.86139 z" />
+    <text
+       xml:space="preserve"
+       style="font-style:italic;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.4879px;font-family:'Edu NSW ACT Cursive';-inkscape-font-specification:'Edu NSW ACT Cursive Bold Italic';word-spacing:1.23364px;writing-mode:lr-tb;direction:ltr;opacity:1;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.202083;paint-order:markers fill stroke"
+       x="224.43906"
+       y="191.3084"
+       id="text172"><tspan
+         id="tspan172"
+         style="font-style:italic;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:Carlito;-inkscape-font-specification:'Carlito Bold Italic';fill:#ffffff;stroke:#ffffff;stroke-width:0;stroke-opacity:1"
+         x="224.43906"
+         y="191.3084">OT</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:italic;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.4879px;font-family:'Edu NSW ACT Cursive';-inkscape-font-specification:'Edu NSW ACT Cursive Bold Italic';word-spacing:1.23364px;writing-mode:lr-tb;direction:ltr;opacity:1;fill:url(#linearGradient230);stroke:url(#linearGradient174);stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:markers fill stroke"
+       x="239.62848"
+       y="191.3084"
+       id="text173"><tspan
+         id="tspan173"
+         style="font-style:italic;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:Carlito;-inkscape-font-specification:'Carlito Bold Italic';fill:url(#linearGradient230);stroke:url(#linearGradient174);stroke-width:0;stroke-opacity:1"
+         x="239.62848"
+         y="191.3084">C</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:italic;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.4879px;font-family:'Edu NSW ACT Cursive';-inkscape-font-specification:'Edu NSW ACT Cursive Bold Italic';text-align:end;word-spacing:1.23364px;writing-mode:lr-tb;direction:ltr;text-anchor:end;opacity:1;fill:#ffffff;fill-opacity:1;stroke:url(#linearGradient180);stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:markers fill stroke"
+       x="253.66631"
+       y="191.3084"
+       id="text178"><tspan
+         id="tspan178"
+         style="font-style:italic;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:Carlito;-inkscape-font-specification:'Carlito Bold Italic';fill:#ffffff;fill-opacity:1;stroke:url(#linearGradient180);stroke-width:0;stroke-opacity:1"
+         x="253.66631"
+         y="191.3084">C</tspan></text>
+  </g>
+</svg>
